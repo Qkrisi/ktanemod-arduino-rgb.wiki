@@ -3,7 +3,7 @@
 
 ## The basics
 
-What you need to do is just declare an integer list (as a class member) called rgbValues: `List<int> rgbValues = new List<int>() {0,0,0};`
+What you need to do is just declare an integer list (as a class member) called arduinoRGBValues: `List<int> arduinoRGBValues = new List<int>() {0,0,0};`
 Always keep the length of it at least 3 (If it's above 3, only the first 3 will count)
 The 1st value will be the **red**, the 2nd will be the **green** and the 3rd will be the **blue** value.
 
