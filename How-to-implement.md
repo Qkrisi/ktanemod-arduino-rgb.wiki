@@ -7,6 +7,8 @@ What you need to do is just declare an integer list called rgbValues: `List<int>
 Always keep the length of it at least 3 (If it's above 3 only the first 3 will count)
 The 1st value will be the **red**, the 2nd will be the **green** and the 3rd will be the **blue** value.
 
+**Important note**: Don't make this variable a property (with `{get;set;}`) or `internal`!
+
 The mod will always get this field and send the values to the arduino. So what you only need to do is change the values of this variable.
 
 ## Declarable fields
