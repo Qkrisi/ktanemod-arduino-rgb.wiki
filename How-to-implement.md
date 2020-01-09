@@ -34,4 +34,4 @@ IEnumerator Wait()
 }
 ```
 
-**Important note**: Don't make these variables a properties (with `{get;set;}`), `internal`, `readonly` or `const`!
+**Important note**: Don't make these variables properties (with `{get;set;}`), `internal`, `readonly` or `const`!
