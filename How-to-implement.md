@@ -33,3 +33,5 @@ IEnumerator Wait()
     //Show the new color on the module now
 }
 ```
+
+**Important note**: Don't make these variables a properties (with `{get;set;}`), `internal`, `readonly` or `const`!
