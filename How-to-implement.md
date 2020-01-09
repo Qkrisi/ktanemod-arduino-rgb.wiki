@@ -19,7 +19,7 @@ __`float arduinoProcessTime;`__ - Very much recommended to use this one. The val
 
 If you think that this much time is too long you can mix these two fields and only wait that much time when the arduino is connected:
 ```cs
-List<int> rgbValues = new List<int>() {0,0,0};
+List<int> arduinoRGBValues = new List<int>() {0,0,0};
 bool arduinoConnected;
 float arduinoProcessTime;
 private readonly float normalWaitTime = .5f; //Insert the float that you want to wait for when there's no Arduino connected
@@ -28,7 +28,7 @@ IEnumerator Wait()
 {
     yield return null;
     //Do some work
-    rgbValues = new List<int>() {255,255,255}; //Insert new values here
+    arduinoRGBValues = new List<int>() {255,255,255}; //Insert new values here
     yield return new WaitForSeconds(arduinoConnected ? arduinoProcessTime : normalWaitTime);
     //Show the new color on the module now
 }
