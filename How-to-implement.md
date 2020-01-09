@@ -20,7 +20,7 @@ If you think that this much time is too long you can mix these two fields and on
 List<int> rgbValues = new List<int>() {0,0,0};
 bool arduinoConnected;
 float arduinoProcessTime;
-private readonly float normalWaitTime = .5f;
+private readonly float normalWaitTime = .5f; //Insert the float that you want to wait for when there's no Arduino connected
 
 IEnumerator Wait()
 {
