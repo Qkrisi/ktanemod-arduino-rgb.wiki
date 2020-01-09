@@ -1,4 +1,4 @@
-### Setup
+# Setup
 ***
 
 *1.* Connect your Arduino to your computer
