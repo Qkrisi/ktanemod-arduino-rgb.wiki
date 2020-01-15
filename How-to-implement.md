@@ -6,6 +6,7 @@
 What you need to do is just declare an integer list (as a class member) called arduinoRGBValues: `List<int> arduinoRGBValues = new List<int>() {0,0,0};`
 Always keep the length of it at least 3 (If it's above 3, only the first 3 will count)
 The 1st value will be the **red**, the 2nd will be the **green** and the 3rd will be the **blue** value.
+Keep in mind that it just sets the brightness of the R- G- and B LEDs (So {0, 0, 0} won't actually produce black just turn the light off)
 
 **Important note**: Don't make this variable a property (with `{get;set;}`) or `internal`!
 
