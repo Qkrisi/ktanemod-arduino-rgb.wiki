@@ -1,6 +1,8 @@
 # Setup
 ***
 
+*1.* Connect your LED / LED Strip to your Arduino (If you're using a LED Strip see [this image](https://hackster.imgix.net/uploads/attachments/954708/Screen-Shot-2019-08-17-at-10.12.28-PM-1024x569.png?auto=compress%2Cformat&w=1280&h=960&fit=max) (1k ohm resistors and TIP120 Darlington transistors) or see [this guide](https://create.arduino.cc/projecthub/najad/12v-rgb-led-with-arduino-fb6c46?f=1) to help you get started (Skip the `Code` part in the guide))
+
 *1.* Connect your Arduino to your computer
 
 *2.* In [Arduino IDE](https://www.arduino.cc/en/main/software) flash [this code](https://raw.githubusercontent.com/Qkrisi/ktanemod-arduino-rgb/master/ArduinoController/ArduinoController.ino) onto your Arduino
