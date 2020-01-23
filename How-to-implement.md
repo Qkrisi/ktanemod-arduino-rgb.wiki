@@ -74,7 +74,7 @@ Create the class if you haven't already (with the name of the script's name)
 
 Now add the `arduinoRGBValues` field (`List<int>`) (For ex. `public List<int> arduinoRGBValues = new List<int>();` (This will be the list the RGB LED / RGB LED Strip will display)
 
-create a public constructor with a `GameObject` argument (Less or more will cause a crash) (This GameObject will be the module object you can do operations with):
+create a public constructor with a `GameObject` argument (Less, more or not creating this constructor will cause a crash) (This GameObject will be the module object you can do operations with):
 ```cs
 public ClassName(GameObject Module)
 {
