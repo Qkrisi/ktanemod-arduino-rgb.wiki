@@ -1,4 +1,7 @@
-# How to implement
+# External implementation
+
+(Implementation module-side)
+
 ***
 
 ## The basics
@@ -55,3 +58,39 @@ IEnumerator Wait()
 You can also set a default value for this float so if the Module implementation is not enabled player side this can be the normalWaitTime -->
 
 **Important note**: Don't make this variable property (with `{get;set;}`), `internal`, `readonly` or `const` and declare this variable as class member only!
+
+# Internal implementation
+
+(Implementation arduino-mod-side)
+
+***
+
+To use this implementation you'll need to create a script (you can name it whatever you want but please relate it to the module's name) in `Reflectors/Modules`.
+Necessary directives: `System.Collections.Generic`; `UnityEngine`
+
+Create the class if you haven't already (with the name of the script's name)
+
+**Important**: Don't inherit any class by this class!
+
+Now add the `arduinoRGBValues` field (`List<int>`) (For ex. `public List<int> arduinoRGBValues = new List<int>();`
+
+create a public constructor with a `GameObject` argument (Less or more will cause a crash) (This GameObject will be the module object you can do operations with):
+```cs
+public ClassName(GameObject Module)
+{
+    //Insert the code here you want to get called when the module is initialised
+}
+```
+
+Now create a public void called `Update` with no arguments (Inserting any will cause a crash) (You can skip this if you don't want to call a method on each frame):
+```cs
+public void Update()
+{
+   //Insert the code here you want to get called on each frame 
+}
+```
+
+The last thing you need to do is opening `Reflector.cs` (in `Reflectors`) and inserting a new KeyValuePair in the `moduleReflectors` dictionary with key=moduleName and value=`new ReflectorClass(null);` (It's important to put a null in the value there)
+for ex. `{"Vectors", new Vectors(null)}`
+
+And that's it, you're done! :smile_cat: 
