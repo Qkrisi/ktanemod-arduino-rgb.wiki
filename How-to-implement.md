@@ -6,7 +6,7 @@
 
 ## The basics
 
-What you need to do is just declare an integer list (as a class member) called arduinoRGBValues: `List<int> arduinoRGBValues = new List<int>() {0,0,0};`
+What you need to do is just declare an integer list (as a class member) called arduinoRGBValues: `List<int> arduinoRGBValues = new List<int>() {0,0,0};` (Necessary directive: `System.Collections.Generic`)
 Always keep the length of it at least 3 (If it's above 3, only the first 3 will count)
 The 1st value will be the **red**, the 2nd will be the **green** and the 3rd will be the **blue** value.
 Keep in mind that it just sets the brightness of the R- G- and B LEDs (So {0, 0, 0} won't actually produce black just turn the light off)
@@ -72,7 +72,7 @@ Create the class if you haven't already (with the name of the script's name)
 
 **Important**: Don't inherit any class by this class!
 
-Now add the `arduinoRGBValues` field (`List<int>`) (For ex. `public List<int> arduinoRGBValues = new List<int>();` (This will be the list the RGB LED / RGB LED Strip will display)
+Now add the `arduinoRGBValues` field (`List<int>`) (For ex. `public List<int> arduinoRGBValues = new List<int>();` (This will be the list the RGB LED / RGB LED Strip will display) (Not declaring this field will cause a crash)
 
 create a public constructor with a `GameObject` argument (Less, more or not creating this constructor will cause a crash) (This GameObject will be the module object you can do operations with):
 ```cs
