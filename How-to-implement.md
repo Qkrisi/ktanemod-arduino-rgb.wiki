@@ -90,7 +90,7 @@ public void Update()
 }
 ```
 
-The last thing you need to do is opening `Reflector.cs` (in `Reflectors`) and inserting a new KeyValuePair in the `moduleReflectors` dictionary with key=moduleName and value=`new ReflectorClass(null);` (It's important to put a null in the value there)
-for ex. `{"Vectors", new Vectors(null)}`
+The last thing you need to do is opening `Reflector.cs` (in `Reflectors`) and inserting a new KeyValuePair in the `moduleReflectors` dictionary with key=moduleName and value=`typeof(<ReflectorClassName>)`
+for ex. `{"Vectors", typeof(Vectors)}`
 
 And that's it, you're done! :smile_cat: 
